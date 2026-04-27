@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-ai-assistant",
+  "name": "AI Assistant (Title, Summary, Tags)",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Auto generate Title, Summary and Tags using Gemini or Ollama.",
+  "author": "Hnimdz11",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
